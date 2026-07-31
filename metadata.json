@@ -1,0 +1,6 @@
+{
+  "name": "초등 올인원 학급 활동 플랫폼",
+  "description": "초등학교 5~6학년 학생과 학급 담임 교사를 위한 올인원 학급 활동 및 AI 피드백 플랫폼",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
